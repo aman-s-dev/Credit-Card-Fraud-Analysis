@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="fraud_project" id="8F82B700-23F8-7741-9715-01C44AE563A5" version="3.5">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:03:02 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>8F82B700-23F8-7741-9715-01C44AE563A5</designId>
+</OSDM_Design>

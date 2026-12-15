@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="FACT_TRANSACTIONS" directorySegmentName="seg_0" id="8E524E94-757F-D5F6-0FAD-F93278998206">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:48 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>4453C2F7-85CC-9EBB-FD93-71EA7F6F9007</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="IS_FRAUD" id="0FF03AA3-BAE8-22C1-708F-C2B9E60855A6">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AMT_ZSCORE" id="31C3F7E2-1598-60E7-1EFD-146BD8E558E1">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TIME_KEY" id="36B8FD57-D9EC-C39B-17A1-1C2FAE2FDE3E">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RULE_RAPID_VELOCITY" id="46CFFAB6-A2EB-8855-F9B4-B1CC9B3B865E">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="AMT" id="725A2A71-3906-D65E-2350-88E2E61DDA31">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RULE_HIGH_AMT_OUTLIER" id="96E795F3-44B5-878E-EC3E-E289275BB3D5">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CC_NUM" id="BBDFF6E9-AEE1-4D63-1245-02FAB9037EE0">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MINS_SINCE_PREV" id="D4D668C7-E4D2-F9A7-884D-FC4F7A1038D5">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PYTHON_FRAUD_FLAG" id="DC795A5E-D4CD-B818-875F-652D4D861A5A">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MERCHANT_ID" id="E03DEC07-E4B8-9D7D-62AC-08B0AE00CCA0">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="RULE_LATENIGHT_SPIKE" id="E3F1D659-C214-464C-939E-981694D85690">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TRANS_NUM" id="EBA1C4E2-5188-4F0D-7B14-0F12C9373826">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TRANS_TIMESTAMP" id="EC0B4832-633B-534D-DC2A-8A38D6F07047">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="IDX_FACT_CC_TIME" id="7C9D461C-8589-1A37-0F1F-FF0DA85F73EE">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+<segment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="SYS_C008661" id="133542F5-DABB-D86C-4657-A76A34415206">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:53 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="SYS_C008659" id="562DE8E8-D721-67B7-C266-0EE8E07DD2C3">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:53 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="SYS_C008660" id="C0735C0D-0335-5EFB-BE52-DB9A6B3B3735">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:53 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="FACT_TRANSACTIONS_PK" id="AB5720DE-0110-B071-3590-13C8D8AD55B4">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:51 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+<segment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+<indexSegment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

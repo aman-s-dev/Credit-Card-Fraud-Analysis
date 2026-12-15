@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="DIM_MERCHANT" directorySegmentName="seg_0" id="E92FC333-556C-CBDA-3469-59FD8A0916DE">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:48 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>4453C2F7-85CC-9EBB-FD93-71EA7F6F9007</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="MERCH_LONG" id="04BB457E-F7D1-99A4-97D4-4502C5290BC0">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MERCH_LAT" id="348D86BD-9330-9BF1-ABEA-C7BE63E8F0EC">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MERCHANT_ID" id="79998845-3E7B-49A3-319F-A4DDE90B9DC8">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="MERCHANT" id="D2FCF1FE-4EBF-A542-3D5A-459127B21FAE">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CATEGORY" id="EC7BF2B3-F718-C657-9487-98A385980A3E">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UQ_MERCHANT" id="F21DCE4B-8882-7AFE-215C-29C345D03E00">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+<segment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="DIM_MERCHANT_PK" id="1444D338-E5C2-712B-4CB5-07BB15B565FB">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:51 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+<segment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+<indexSegment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UQ_MERCHANT" id="368BE1F7-1503-D0C0-F250-71AF7DB60045">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:51 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<segment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+<existingIndex>F21DCE4B-8882-7AFE-215C-29C345D03E00</existingIndex>
+<indexSegment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

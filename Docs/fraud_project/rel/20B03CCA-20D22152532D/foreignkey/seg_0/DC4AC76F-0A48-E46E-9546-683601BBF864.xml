@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DC4AC76F-0A48-E46E-9546-683601BBF864" containerWithKeyObject="8E524E94-757F-D5F6-0FAD-F93278998206" localFKIndex="133542F5-DABB-D86C-4657-A76A34415206" name="SYS_C008661">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008661</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:53 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<referredTableLongName>SYSTEM.DIM_TIME</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A4B7E404-3D85-95A0-F801-2989EC0FF1CA</referredTableID>
+<keyObject>815FF248-E9D0-4688-5F97-65BBA5A8DAE3</keyObject>
+<referredKeyID>815FF248-E9D0-4688-5F97-65BBA5A8DAE3</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>TIME_KEY</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,139 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E92FC333-556C-CBDA-3469-59FD8A0916DE" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="DIM_MERCHANT">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>DIM_MERCHANT</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:48 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="MERCHANT_ID" id="79998845-3E7B-49A3-319F-A4DDE90B9DC8">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_MERCHANT</sourceObjSchema>
+<sourceObjName>MERCHANT_ID</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementGenerateAlways>true</autoIncrementGenerateAlways>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="MERCHANT" id="D2FCF1FE-4EBF-A542-3D5A-459127B21FAE">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_MERCHANT</sourceObjSchema>
+<sourceObjName>MERCHANT</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 BYTE</dataTypeSize>
+<ownDataTypeParameters>150 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CATEGORY" id="EC7BF2B3-F718-C657-9487-98A385980A3E">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_MERCHANT</sourceObjSchema>
+<sourceObjName>CATEGORY</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 BYTE</dataTypeSize>
+<ownDataTypeParameters>60 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MERCH_LAT" id="348D86BD-9330-9BF1-ABEA-C7BE63E8F0EC">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_MERCHANT</sourceObjSchema>
+<sourceObjName>MERCH_LAT</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,10,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MERCH_LONG" id="04BB457E-F7D1-99A4-97D4-4502C5290BC0">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_MERCHANT</sourceObjSchema>
+<sourceObjName>MERCH_LONG</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,10,6</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1444D338-E5C2-712B-4CB5-07BB15B565FB" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="DIM_MERCHANT_PK">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008655</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="79998845-3E7B-49A3-319F-A4DDE90B9DC8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="368BE1F7-1503-D0C0-F250-71AF7DB60045" name="UQ_MERCHANT">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>UQ_MERCHANT</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:51 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D2FCF1FE-4EBF-A542-3D5A-459127B21FAE"/>
+<colUsage columnID="EC7BF2B3-F718-C657-9487-98A385980A3E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F21DCE4B-8882-7AFE-215C-29C345D03E00" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="UQ_MERCHANT">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>UQ_MERCHANT</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D2FCF1FE-4EBF-A542-3D5A-459127B21FAE"/>
+<colUsage columnID="EC7BF2B3-F718-C657-9487-98A385980A3E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

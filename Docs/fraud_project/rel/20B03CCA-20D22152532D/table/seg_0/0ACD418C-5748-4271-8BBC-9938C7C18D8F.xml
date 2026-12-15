@@ -1,0 +1,166 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0ACD418C-5748-4271-8BBC-9938C7C18D8F" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="DIM_CARDHOLDER">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>DIM_CARDHOLDER</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:48 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CC_NUM" id="23BA5848-B939-893E-5B45-AFD76920140A">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>CC_NUM</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,20,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FIRST_NAME" id="62DB12D1-C266-97EF-B862-1D3C6C406BF2">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>FIRST_NAME</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 BYTE</dataTypeSize>
+<ownDataTypeParameters>60 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LAST_NAME" id="63E395D2-7D01-0BA1-24BB-2FDAD271215A">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>LAST_NAME</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60 BYTE</dataTypeSize>
+<ownDataTypeParameters>60 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="GENDER" id="8362436B-12EC-4258-8327-7F00695683A7">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>GENDER</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5 BYTE</dataTypeSize>
+<ownDataTypeParameters>5 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CITY" id="DC7CA310-D228-FA83-B93D-F698927A45A5">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>CITY</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 BYTE</dataTypeSize>
+<ownDataTypeParameters>80 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="STATE" id="6C314CAA-5A84-6AB8-F603-AABA77154A7D">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>STATE</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 BYTE</dataTypeSize>
+<ownDataTypeParameters>10 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CITY_POP" id="13644F43-DF85-669A-2049-F302102ACC3D">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>CITY_POP</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,12,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="JOB" id="93E775A4-214D-CC8C-F742-884C0F8517B0">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>JOB</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>120 BYTE</dataTypeSize>
+<ownDataTypeParameters>120 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DOB" id="C027C779-9F50-A3DC-A57E-48FC22700FEF">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_CARDHOLDER</sourceObjSchema>
+<sourceObjName>DOB</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="75C3537F-1112-33D0-8604-BBB5A6782F84" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="DIM_CARDHOLDER_PK">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008653</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23BA5848-B939-893E-5B45-AFD76920140A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

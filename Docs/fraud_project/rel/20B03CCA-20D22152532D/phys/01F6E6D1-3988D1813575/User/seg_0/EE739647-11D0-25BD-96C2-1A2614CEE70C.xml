@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="SYSTEM" directorySegmentName="seg_0" id="EE739647-11D0-25BD-96C2-1A2614CEE70C">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjName>SYSTEM</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:48 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+</UserOraclev10g>

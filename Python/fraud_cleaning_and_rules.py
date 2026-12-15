@@ -3,7 +3,6 @@ import pandas as pd
 import numpy as np
 
 # 1. Load Data
-# input_path = os.path.join("data", r"Data/fraudTest.csv")
 output_dir = "data"
 os.makedirs(output_dir, exist_ok=True)
 

@@ -1,0 +1,284 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8E524E94-757F-D5F6-0FAD-F93278998206" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="FACT_TRANSACTIONS">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>FACT_TRANSACTIONS</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:48 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="TRANS_NUM" id="EBA1C4E2-5188-4F0D-7B14-0F12C9373826">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>TRANS_NUM</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>64 BYTE</dataTypeSize>
+<ownDataTypeParameters>64 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CC_NUM" id="BBDFF6E9-AEE1-4D63-1245-02FAB9037EE0">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>CC_NUM</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,20,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="835236DD-30C4-2CBA-236A-A8E9B1665539" referredColumn="23BA5848-B939-893E-5B45-AFD76920140A"/>
+</associations>
+</Column>
+<Column name="MERCHANT_ID" id="E03DEC07-E4B8-9D7D-62AC-08B0AE00CCA0">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>MERCHANT_ID</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BB3E09ED-A771-CE2A-DD0C-7EF1AE85B8A9" referredColumn="79998845-3E7B-49A3-319F-A4DDE90B9DC8"/>
+</associations>
+</Column>
+<Column name="TIME_KEY" id="36B8FD57-D9EC-C39B-17A1-1C2FAE2FDE3E">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>TIME_KEY</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DC4AC76F-0A48-E46E-9546-683601BBF864" referredColumn="4E12CB08-97B1-D4D3-3A7E-FE1CCC4F9383"/>
+</associations>
+</Column>
+<Column name="TRANS_TIMESTAMP" id="EC0B4832-633B-534D-DC2A-8A38D6F07047">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>TRANS_TIMESTAMP</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AMT" id="725A2A71-3906-D65E-2350-88E2E61DDA31">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>AMT</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="AMT_ZSCORE" id="31C3F7E2-1598-60E7-1EFD-146BD8E558E1">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>AMT_ZSCORE</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,10,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MINS_SINCE_PREV" id="D4D668C7-E4D2-F9A7-884D-FC4F7A1038D5">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>MINS_SINCE_PREV</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>12</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,12,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RULE_HIGH_AMT_OUTLIER" id="96E795F3-44B5-878E-EC3E-E289275BB3D5">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>RULE_HIGH_AMT_OUTLIER</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RULE_LATENIGHT_SPIKE" id="E3F1D659-C214-464C-939E-981694D85690">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>RULE_LATENIGHT_SPIKE</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RULE_RAPID_VELOCITY" id="46CFFAB6-A2EB-8855-F9B4-B1CC9B3B865E">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>RULE_RAPID_VELOCITY</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PYTHON_FRAUD_FLAG" id="DC795A5E-D4CD-B818-875F-652D4D861A5A">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>PYTHON_FRAUD_FLAG</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IS_FRAUD" id="0FF03AA3-BAE8-22C1-708F-C2B9E60855A6">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>FACT_TRANSACTIONS</sourceObjSchema>
+<sourceObjName>IS_FRAUD</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AB5720DE-0110-B071-3590-13C8D8AD55B4" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="FACT_TRANSACTIONS_PK">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008658</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EBA1C4E2-5188-4F0D-7B14-0F12C9373826"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7C9D461C-8589-1A37-0F1F-FF0DA85F73EE" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="IDX_FACT_CC_TIME">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>IDX_FACT_CC_TIME</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBDFF6E9-AEE1-4D63-1245-02FAB9037EE0"/>
+<colUsage columnID="EC0B4832-633B-534D-DC2A-8A38D6F07047"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="562DE8E8-D721-67B7-C266-0EE8E07DD2C3" name="SYS_C008659">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:53 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBDFF6E9-AEE1-4D63-1245-02FAB9037EE0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C0735C0D-0335-5EFB-BE52-DB9A6B3B3735" name="SYS_C008660">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:53 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E03DEC07-E4B8-9D7D-62AC-08B0AE00CCA0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="133542F5-DABB-D86C-4657-A76A34415206" name="SYS_C008661">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:53 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="36B8FD57-D9EC-C39B-17A1-1C2FAE2FDE3E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

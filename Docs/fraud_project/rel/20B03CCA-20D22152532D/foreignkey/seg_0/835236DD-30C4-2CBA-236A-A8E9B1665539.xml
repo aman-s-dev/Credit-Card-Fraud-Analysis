@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="835236DD-30C4-2CBA-236A-A8E9B1665539" containerWithKeyObject="8E524E94-757F-D5F6-0FAD-F93278998206" localFKIndex="562DE8E8-D721-67B7-C266-0EE8E07DD2C3" name="SYS_C008659">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008659</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:53 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<referredTableLongName>SYSTEM.DIM_CARDHOLDER</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0ACD418C-5748-4271-8BBC-9938C7C18D8F</referredTableID>
+<keyObject>75C3537F-1112-33D0-8604-BBB5A6782F84</keyObject>
+<referredKeyID>75C3537F-1112-33D0-8604-BBB5A6782F84</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>CC_NUM</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

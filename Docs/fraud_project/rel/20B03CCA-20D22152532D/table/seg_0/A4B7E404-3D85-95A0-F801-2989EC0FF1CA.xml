@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A4B7E404-3D85-95A0-F801-2989EC0FF1CA" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="DIM_TIME">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>DIM_TIME</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:48 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="TIME_KEY" id="4E12CB08-97B1-D4D3-3A7E-FE1CCC4F9383">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_TIME</sourceObjSchema>
+<sourceObjName>TIME_KEY</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TRANS_DATE" id="11832903-A79D-C69C-5459-30E7EA2192C2">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_TIME</sourceObjSchema>
+<sourceObjName>TRANS_DATE</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TRANS_HOUR" id="24B7B31F-0F2D-9177-3A50-38A0EC0E1959">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_TIME</sourceObjSchema>
+<sourceObjName>TRANS_HOUR</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,2,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DAY_OF_WEEK" id="8E06835A-1DF0-D4CC-2303-63BDA56CD749">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_TIME</sourceObjSchema>
+<sourceObjName>DAY_OF_WEEK</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 BYTE</dataTypeSize>
+<ownDataTypeParameters>15 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IS_WEEKEND" id="41E3D03A-8BF0-21E1-AB87-1C22D631FA82">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_TIME</sourceObjSchema>
+<sourceObjName>IS_WEEKEND</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IS_MIDNIGHT_EDGE" id="F2A254DD-C096-DCEE-3CB0-CD740163ED93">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>DIM_TIME</sourceObjSchema>
+<sourceObjName>IS_MIDNIGHT_EDGE</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="815FF248-E9D0-4688-5F97-65BBA5A8DAE3" schemaObject="E7F844AB-70B7-FC1D-B575-5B50838B02EF" name="DIM_TIME_PK">
+<sourceConnName>Fraud_Project</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>SYS_C008657</sourceObjName>
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4E12CB08-97B1-D4D3-3A7E-FE1CCC4F9383"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

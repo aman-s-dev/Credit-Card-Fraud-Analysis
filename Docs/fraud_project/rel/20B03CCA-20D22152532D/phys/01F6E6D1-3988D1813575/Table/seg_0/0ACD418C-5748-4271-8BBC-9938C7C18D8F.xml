@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="DIM_CARDHOLDER" directorySegmentName="seg_0" id="0ACD418C-5748-4271-8BBC-9938C7C18D8F">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:48 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>4453C2F7-85CC-9EBB-FD93-71EA7F6F9007</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="CITY_POP" id="13644F43-DF85-669A-2049-F302102ACC3D">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CC_NUM" id="23BA5848-B939-893E-5B45-AFD76920140A">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FIRST_NAME" id="62DB12D1-C266-97EF-B862-1D3C6C406BF2">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LAST_NAME" id="63E395D2-7D01-0BA1-24BB-2FDAD271215A">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="STATE" id="6C314CAA-5A84-6AB8-F603-AABA77154A7D">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="GENDER" id="8362436B-12EC-4258-8327-7F00695683A7">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="JOB" id="93E775A4-214D-CC8C-F742-884C0F8517B0">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="DOB" id="C027C779-9F50-A3DC-A57E-48FC22700FEF">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CITY" id="DC7CA310-D228-FA83-B93D-F698927A45A5">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:49 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="DIM_CARDHOLDER_PK" id="75C3537F-1112-33D0-8604-BBB5A6782F84">
+<createdBy>78279</createdBy>
+<createdTime>2026-12-15 15:04:51 UTC</createdTime>
+<ownerDesignName>fraud_project</ownerDesignName>
+<schemaObject>E7F844AB-70B7-FC1D-B575-5B50838B02EF</schemaObject>
+<segment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</segment>
+<tableSpace>4A7E69DA-7F2D-C418-C0C9-3373CDBFA150</tableSpace>
+<indexSegment>ACBC0DD9-3D57-F11D-2888-3ED5CECCAA4E</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>
