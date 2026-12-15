@@ -1,5 +1,4 @@
 # .gitignore
 Data/*
 __pycache__/
-.venv/
 Docs/vw_fraud_analysis.csv
