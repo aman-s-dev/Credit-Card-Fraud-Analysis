@@ -1,4 +1,4 @@
 # .gitignore
 Data/*
 __pycache__/
-Docs/vw_fraud_analysis.csv
+Docs/*.csv
