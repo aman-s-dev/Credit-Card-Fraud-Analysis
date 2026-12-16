@@ -1,6 +1,5 @@
 # .gitignore
 Data/*
-Docs/*
 
 __pycache__/
 .venv/
